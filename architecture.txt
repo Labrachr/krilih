@@ -1,0 +1,45 @@
+krilih/
+│
+├── index.html
+├── annonces.html
+├── annonce.html
+├── publier.html
+├── login.html
+├── register.html
+├── profil.html
+├── mes-annonces.html
+├── favoris.html
+├── contact.html
+├── conditions.html
+├── 404.html
+│
+├── assets/
+│   ├── css/
+│   │      style.css
+│   │      home.css
+│   │      annonces.css
+│   │      annonce.css
+│   │      publier.css
+│   │      auth.css
+│   │      profil.css
+│   │      responsive.css
+│   │
+│   ├── js/
+│   │      main.js
+│   │      home.js
+│   │      annonces.js
+│   │      annonce.js
+│   │      publier.js
+│   │      auth.js
+│   │      profil.js
+│   │
+│   ├── images/
+│   │      logo.png
+│   │      hero.jpg
+│   │      categories/
+│   │      annonces/
+│   │      icons/
+│   │
+│   └── fonts/
+│
+└── README.md

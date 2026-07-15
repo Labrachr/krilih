@@ -1,0 +1,1 @@
+document.querySelectorAll('.card a:last-child').forEach(a=>a.onclick=e=>{e.preventDefault();if(confirm('Supprimer cette annonce ?')) alert('Suppression simulée');});

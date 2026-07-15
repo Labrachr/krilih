@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Krilih.ma - Connexion</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f8fafc;
+}
+
+/* HEADER */
+
+header{
+    background:#0f766e;
+    padding:20px;
+}
+
+nav{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo img{
+    height:55px;
+}
+
+.logo a{
+    display:flex;
+    align-items:center;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:bold;
+}
+
+.menu a:hover{
+    color:#99f6e4;
+}
+
+/* LOGIN */
+
+.container{
+    max-width:450px;
+    margin:70px auto;
+    background:white;
+    padding:35px;
+    border-radius:12px;
+    box-shadow:0 3px 15px rgba(0,0,0,.1);
+}
+
+.container h1{
+    text-align:center;
+    color:#0f766e;
+    margin-bottom:10px;
+}
+
+.container p{
+    text-align:center;
+    color:#666;
+    margin-bottom:30px;
+}
+
+label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:bold;
+}
+
+input{
+    width:100%;
+    padding:14px;
+    margin-bottom:20px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:15px;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:8px;
+    background:#14b8a6;
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#0f766e;
+}
+
+.options{
+    display:flex;
+    justify-content:space-between;
+    margin-top:20px;
+    font-size:14px;
+}
+
+.options a{
+    color:#0f766e;
+    text-decoration:none;
+}
+
+.options a:hover{
+    text-decoration:underline;
+}
+
+/* FOOTER */
+
+footer{
+    margin-top:60px;
+    background:#0f766e;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+
+nav{
+    flex-direction:column;
+    gap:15px;
+}
+
+.menu{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.container{
+    width:90%;
+}
+
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+
+<nav>
+
+<div class="logo">
+<a href="index.html">
+<img src="img/logo.png" alt="Logo">
+</a>
+</div>
+
+<div class="menu">
+<a href="index.html">Accueil</a>
+<a href="annonces.html">Annonces</a>
+<a href="publier.html">Publier</a>
+<a href="connexion.html">Connexion</a>
+</div>
+
+</nav>
+
+</header>
+
+<div class="container">
+
+<h1>Connexion</h1>
+
+<p>Connectez-vous pour gérer vos annonces.</p>
+
+<form>
+
+<label>Adresse e-mail</label>
+
+<input
+type="email"
+placeholder="Votre adresse e-mail"
+required>
+
+<label>Mot de passe</label>
+
+<input
+type="password"
+placeholder="Votre mot de passe"
+required>
+
+<button type="submit">
+Se connecter
+</button>
+
+</form>
+
+<div class="options">
+
+<a href="#">Mot de passe oublié ?</a>
+
+<a href="inscription.html">
+Créer un compte
+</a>
+
+</div>
+
+</div>
+
+<footer>
+
+© 2026 Krilih.ma - Tous droits réservés
+
+</footer>
+
+</body>
+</html>

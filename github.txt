@@ -1,0 +1,28 @@
+main
+│
+├── frontend-html
+├── frontend-css
+├── frontend-js
+├── backend-node
+├── admin-panel
+└── production
+
+créer un dépôt Git avec une organisation comme celle-ci :
+
+
+
+Notre dépôt Git
+
+Je te recommande cette stratégie de commits :
+
+Initial project structure
+Create global layout
+Create homepage
+Create announcement cards
+Create search system
+Create login page
+Create publish page
+Add responsive design
+Add JavaScript interactions
+Create backend API
+Deploy first version

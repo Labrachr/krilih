@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Krilih.ma - Annonces</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#f8fafc;
+    color:#222;
+}
+
+/* HEADER */
+
+header{
+    background:#0f766e;
+    color:white;
+    padding:20px;
+}
+
+nav{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo img{
+    height:55px;
+}
+
+.logo a{
+    display:flex;
+    align-items:center;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.menu a:hover{
+    color:#99f6e4;
+}
+
+/* PAGE TITLE */
+
+.page-title{
+    max-width:1200px;
+    margin:40px auto 20px;
+    padding:0 20px;
+}
+
+.page-title h1{
+    font-size:38px;
+    color:#0f766e;
+}
+
+.page-title p{
+    color:#666;
+    margin-top:8px;
+}
+
+/* FILTERS */
+
+.filters{
+    max-width:1200px;
+    margin:auto;
+    padding:20px;
+    background:white;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:15px;
+}
+
+.filters input,
+.filters select{
+    padding:14px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    font-size:15px;
+}
+
+.filters button{
+    background:#14b8a6;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+}
+
+.filters button:hover{
+    background:#0f766e;
+}
+
+/* RESULTS */
+
+.results{
+    max-width:1200px;
+    margin:40px auto;
+    padding:0 20px;
+}
+
+.results-header{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:20px;
+}
+
+.results-header h2{
+    color:#0f766e;
+}
+
+.results-header span{
+    color:#666;
+}
+
+/* GRID */
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+/* CARD */
+
+.card{
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 3px 12px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.image{
+    height:220px;
+    background:#d1d5db;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:70px;
+}
+
+.info{
+    padding:18px;
+}
+
+.price{
+    color:#0f766e;
+    font-size:24px;
+    font-weight:bold;
+    margin-bottom:10px;
+}
+
+.title{
+    font-size:20px;
+    margin-bottom:10px;
+}
+
+.location{
+    color:#777;
+    margin-bottom:8px;
+}
+
+.category{
+    display:inline-block;
+    background:#ccfbf1;
+    color:#0f766e;
+    padding:5px 12px;
+    border-radius:20px;
+    font-size:14px;
+    margin-top:8px;
+}
+
+.details{
+    margin-top:20px;
+}
+
+.details a{
+    display:block;
+    text-align:center;
+    text-decoration:none;
+    background:#14b8a6;
+    color:white;
+    padding:12px;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.details a:hover{
+    background:#0f766e;
+}
+
+/* PAGINATION */
+
+.pagination{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    margin:50px 0;
+}
+
+.pagination a{
+    width:45px;
+    height:45px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-decoration:none;
+    background:white;
+    color:#0f766e;
+    border-radius:8px;
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+}
+
+.pagination a.active{
+    background:#14b8a6;
+    color:white;
+}
+
+/* FOOTER */
+
+footer{
+    background:#0f766e;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+@media(max-width:768px){
+
+nav{
+    flex-direction:column;
+    gap:15px;
+}
+
+.menu{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.results-header{
+    flex-direction:column;
+    gap:10px;
+}
+
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+
+<nav>
+
+<div class="logo">
+<a href="index.html">
+<img src="img/logo.png" alt="logo">
+</a>
+</div>
+
+<div class="menu">
+<a href="index.html">Accueil</a>
+<a href="annonces.html">Annonces</a>
+<a href="publier.html">Publier</a>
+<a href="connexion.html">Connexion</a>
+</div>
+
+</nav>
+
+</header>
+
+<div class="page-title">
+
+<h1>Toutes les annonces</h1>
+
+<p>Découvrez des centaines d'objets à louer partout au Maroc.</p>
+
+</div>
+
+<div class="filters">
+
+<input type="text" placeholder="Que recherchez-vous ?">
+
+<select>
+<option>Toutes les catégories</option>
+<option>Bricolage</option>
+<option>Camping</option>
+<option>Électronique</option>
+<option>Événementiel</option>
+</select>
+
+<select>
+<option>Toutes les villes</option>
+<option>Rabat</option>
+<option>Casablanca</option>
+<option>Marrakech</option>
+<option>Tanger</option>
+<option>Agadir</option>
+</select>
+
+<input type="number" placeholder="Prix maximum (DH)">
+
+<button>Rechercher</button>
+
+</div>
+
+<section class="results">
+
+<div class="results-header">
+
+<h2>24 annonces trouvées</h2>
+
+<span>Trier par : Plus récentes</span>
+
+</div>
+
+<div class="grid">
+
+<div class="card">
+
+<div class="image">🔨</div>
+
+<div class="info">
+
+<div class="price">80 DH / jour</div>
+
+<div class="title">Perceuse Bosch Professionnelle</div>
+
+<div class="location">📍 Rabat</div>
+
+<div class="category">Bricolage</div>
+
+<div class="details">
+<a href="annonce.html">Voir l'annonce</a>
+</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<div class="image">🏕️</div>
+
+<div class="info">
+
+<div class="price">150 DH / jour</div>
+
+<div class="title">Tente 6 places</div>
+
+<div class="location">📍 Marrakech</div>
+
+<div class="category">Camping</div>
+
+<div class="details">
+<a href="annonce.html">Voir l'annonce</a>
+</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<div class="image">📷</div>
+
+<div class="info">
+
+<div class="price">300 DH / jour</div>
+
+<div class="title">Canon EOS 90D</div>
+
+<div class="location">📍 Casablanca</div>
+
+<div class="category">Électronique</div>
+
+<div class="details">
+<a href="annonce.html">Voir l'annonce</a>
+</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<div class="image">🎉</div>
+
+<div class="info">
+
+<div class="price">450 DH / jour</div>
+
+<div class="title">Sono complète</div>
+
+<div class="location">📍 Tanger</div>
+
+<div class="category">Événementiel</div>
+
+<div class="details">
+<a href="annonce.html">Voir l'annonce</a>
+</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<div class="image">🚲</div>
+
+<div class="info">
+
+<div class="price">90 DH / jour</div>
+
+<div class="title">Vélo VTT</div>
+
+<div class="location">📍 Agadir</div>
+
+<div class="category">Sport</div>
+
+<div class="details">
+<a href="annonce.html">Voir l'annonce</a>
+</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<div class="image">🧰</div>
+
+<div class="info">
+
+<div class="price">70 DH / jour</div>
+
+<div class="title">Boîte à outils complète</div>
+
+<div class="location">📍 Fès</div>
+
+<div class="category">Bricolage</div>
+
+<div class="details">
+<a href="annonce.html">Voir l'annonce</a>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="pagination">
+
+<a href="#">1</a>
+<a href="#" class="active">2</a>
+<a href="#">3</a>
+<a href="#">4</a>
+<a href="#">></a>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Krilih.ma - Tous droits réservés
+
+</footer>
+
+</body>
+</html>

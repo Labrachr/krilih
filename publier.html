@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Publier une annonce - Krilih.ma</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:#f8fafc}
+header,footer{background:#0f766e;color:#fff;padding:20px}nav{max-width:1200px;margin:auto;display:flex;justify-content:space-between;align-items:center}
+.menu a{color:#fff;text-decoration:none;margin-left:20px}.logo img{height:55px}
+.container{max-width:900px;margin:40px auto;background:#fff;padding:30px;border-radius:12px;box-shadow:0 2px 10px rgba(0,0,0,.1)}
+h1{color:#0f766e}label{display:block;margin-top:16px;font-weight:bold}
+input,select,textarea{width:100%;padding:12px;margin-top:6px;border:1px solid #ccc;border-radius:8px;box-sizing:border-box}
+textarea{min-height:140px;resize:vertical}
+button{margin-top:25px;background:#14b8a6;color:#fff;border:none;padding:14px 24px;border-radius:8px;font-size:16px;cursor:pointer}
+button:hover{background:#0f766e}
+</style></head><body>
+<header><nav><div class="logo"><a href="index.html"><img src="img/logo.png" alt="logo"></a></div>
+<div class="menu"><a href="index.html">Accueil</a><a href="annonces.html">Annonces</a><a href="publier.html">Publier</a><a href="connexion.html">Connexion</a></div></nav></header>
+<div class="container">
+<h1>Publier une annonce</h1>
+<form>
+<label>Titre de l'annonce</label><input type="text" placeholder="Ex : Perceuse Bosch Professionnelle">
+<label>Catégorie</label><select><option>Bricolage</option><option>Camping</option><option>Électronique</option><option>Événementiel</option><option>Sport</option><option>Autre</option></select>
+<label>Ville</label><input type="text" placeholder="Ex : Rabat">
+<label>Prix (DH / jour)</label><input type="number">
+<label>Durée minimale de location</label><input type="text" placeholder="Ex : 1 jour">
+<label>Numéro de téléphone</label><input type="tel" placeholder="+212 6 XX XX XX XX">
+<label>Photos</label><input type="file" multiple accept="image/*">
+<label>Description</label><textarea placeholder="Décrivez votre objet..."></textarea>
+<button type="submit">Publier mon annonce</button>
+</form></div>
+<footer>© 2026 Krilih.ma</footer>
+</body></html>

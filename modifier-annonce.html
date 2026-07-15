@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modifier une annonce - Krilih</title>
+
+    <link rel="stylesheet" href="modifier-annonce.css">
+</head>
+<body>
+
+<header>
+
+    <div class="logo">
+        <img src="img/logo.jpg" alt="Krilih">
+        <h1>Krilih</h1>
+    </div>
+
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="annonces.html">Annonces</a>
+        <a href="publier-annonce.html">Publier</a>
+        <a href="profil.html">Profil</a>
+    </nav>
+
+</header>
+
+<main class="container">
+
+    <h2>Modifier une annonce</h2>
+
+    <form id="editAnnonceForm">
+
+        <div class="section">
+            <label>Titre</label>
+            <input
+                type="text"
+                value="Perceuse Bosch Professionnelle"
+                required>
+        </div>
+
+        <div class="section">
+            <label>Catégorie</label>
+
+            <select required>
+
+                <option>Bricolage</option>
+                <option>Électronique</option>
+                <option>Immobilier</option>
+                <option>Voitures</option>
+                <option>Motos</option>
+                <option>Sport</option>
+
+            </select>
+
+        </div>
+
+        <div class="section">
+
+            <label>Ville</label>
+
+            <input
+                type="text"
+                value="Rabat"
+                required>
+
+        </div>
+
+        <div class="section">
+
+            <label>Prix (DH)</label>
+
+            <input
+                type="number"
+                value="150"
+                required>
+
+        </div>
+
+        <div class="section">
+
+            <label>Description</label>
+
+            <textarea rows="8" required>Perceuse disponible à la location, très bon état.</textarea>
+
+        </div>
+
+        <div class="section">
+
+            <label>Téléphone</label>
+
+            <input
+                type="tel"
+                value="+212600000000"
+                required>
+
+        </div>
+
+        <div class="section">
+
+            <label>Statut</label>
+
+            <select>
+
+                <option selected>Disponible</option>
+                <option>Loué</option>
+                <option>Désactivé</option>
+
+            </select>
+
+        </div>
+
+        <div class="section">
+
+            <label>Modifier les photos</label>
+
+            <input type="file" multiple accept="image/*">
+
+        </div>
+
+        <div class="buttons">
+
+            <button type="button" id="previewBtn">
+                Prévisualiser
+            </button>
+
+            <button type="submit">
+                Enregistrer
+            </button>
+
+            <button type="button" id="deleteBtn">
+                Supprimer l'annonce
+            </button>
+
+        </div>
+
+    </form>
+
+</main>
+
+<script src="modifier-annonce.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,1 @@
+const m=document.getElementById('mainImage');document.querySelectorAll('.thumb').forEach(t=>t.onclick=()=>{document.querySelectorAll('.thumb').forEach(x=>x.classList.remove('active'));t.classList.add('active');m.src=t.src.replace('150x90','800x450').replace(/text=\d/,'text=Photo')});

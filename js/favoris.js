@@ -1,0 +1,1 @@
+document.querySelector('.remove')?.addEventListener('click',()=>{if(confirm('Retirer des favoris ?')) alert('Annonce retirée (simulation).');});

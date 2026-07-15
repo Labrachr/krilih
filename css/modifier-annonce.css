@@ -1,0 +1,19 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f4f6f9;color:#333}
+header{display:flex;justify-content:space-between;align-items:center;padding:16px 8%;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.logo{display:flex;align-items:center;gap:10px}
+.logo img{width:42px;height:42px}
+nav a{text-decoration:none;color:#333;margin-left:18px;font-weight:600}
+.container{max-width:900px;margin:40px auto;background:#fff;padding:30px;border-radius:12px;box-shadow:0 8px 20px rgba(0,0,0,.08)}
+h2{text-align:center;color:#2e7d32;margin-bottom:25px}
+.section{margin-bottom:18px}
+label{display:block;margin-bottom:8px;font-weight:bold}
+input,select,textarea{width:100%;padding:12px;border:1px solid #ccc;border-radius:8px}
+textarea{resize:vertical}
+.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+button{padding:12px 18px;border:none;border-radius:8px;cursor:pointer;font-weight:bold}
+button[type=submit]{background:#2e7d32;color:#fff}
+#previewBtn{background:#1976d2;color:#fff}
+#deleteBtn{background:#d32f2f;color:#fff}
+button:hover{opacity:.9}
+@media(max-width:768px){header{flex-direction:column;gap:12px}.buttons{flex-direction:column}}

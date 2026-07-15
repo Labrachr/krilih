@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Publier une annonce - Krilih</title>
+    <link rel="stylesheet" href="publier-annonce.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <img src="img/logo.jpg" alt="Krilih">
+        <h1>Krilih</h1>
+    </div>
+
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="annonces.html">Annonces</a>
+        <a href="favoris.html">Favoris</a>
+        <a href="profil.html">Profil</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <h2>Publier une annonce</h2>
+
+    <form id="annonceForm">
+
+        <div class="section">
+            <label>Titre</label>
+            <input type="text" placeholder="Ex : Perceuse Bosch Professionnelle" required>
+        </div>
+
+        <div class="section">
+            <label>Catégorie</label>
+            <select required>
+                <option value="">Choisir...</option>
+                <option>Bricolage</option>
+                <option>Électronique</option>
+                <option>Voitures</option>
+                <option>Motos</option>
+                <option>Immobilier</option>
+                <option>Jardin</option>
+                <option>Sport</option>
+                <option>Événementiel</option>
+                <option>Autres</option>
+            </select>
+        </div>
+
+        <div class="section">
+            <label>Ville</label>
+            <input type="text" placeholder="Rabat" required>
+        </div>
+
+        <div class="section">
+            <label>Prix (DH)</label>
+            <input type="number" min="0" placeholder="150" required>
+        </div>
+
+        <div class="section">
+            <label>Description</label>
+            <textarea rows="8" placeholder="Décrivez votre annonce..." required></textarea>
+        </div>
+
+        <div class="section">
+            <label>Téléphone</label>
+            <input type="tel" placeholder="+212 6 XX XX XX XX" required>
+        </div>
+
+        <div class="section">
+            <label>Photos</label>
+            <input type="file" multiple accept="image/*">
+        </div>
+
+        <div class="buttons">
+            <button type="button">Enregistrer comme brouillon</button>
+            <button type="submit">Publier l'annonce</button>
+        </div>
+
+    </form>
+
+</main>
+
+<script src="publier-annonce.js"></script>
+
+</body>
+</html>

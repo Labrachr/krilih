@@ -1,0 +1,391 @@
+/* ===========================
+   KRILIH.MA
+   inscription.css
+===========================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+:root{
+    --primary:#0f766e;
+    --secondary:#14b8a6;
+    --background:#f8fafc;
+    --white:#ffffff;
+    --text:#222;
+    --gray:#777;
+    --border:#dcdcdc;
+    --error:#dc2626;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:var(--background);
+    color:var(--text);
+}
+
+/* ================= HEADER ================= */
+
+header{
+    background:var(--primary);
+    padding:18px 0;
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+}
+
+nav{
+    max-width:1200px;
+    margin:auto;
+    padding:0 20px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo img{
+    height:55px;
+}
+
+.logo a{
+    display:flex;
+    align-items:center;
+}
+
+.menu{
+    display:flex;
+    align-items:center;
+    gap:25px;
+}
+
+.menu a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.menu a:hover{
+    color:#99f6e4;
+}
+
+/* ================= MAIN ================= */
+
+main{
+    max-width:1200px;
+    margin:60px auto;
+    padding:0 20px;
+}
+
+/* ================= CARD ================= */
+
+.register{
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+
+    background:white;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.12);
+
+}
+
+/* ================= LEFT ================= */
+
+.left{
+
+    background:linear-gradient(
+        135deg,
+        var(--primary),
+        var(--secondary)
+    );
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:40px;
+
+}
+
+.left img{
+
+    width:100%;
+    max-width:420px;
+
+}
+
+/* ================= RIGHT ================= */
+
+.right{
+
+    padding:45px;
+
+}
+
+.right h1{
+
+    color:var(--primary);
+
+    font-size:36px;
+
+    margin-bottom:10px;
+
+}
+
+.right p{
+
+    color:var(--gray);
+
+    margin-bottom:30px;
+
+    line-height:1.6;
+
+}
+
+/* ================= FORM ================= */
+
+.input-group{
+
+    margin-bottom:18px;
+
+}
+
+.input-group label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    font-weight:bold;
+
+}
+
+.input-group input,
+.input-group select{
+
+    width:100%;
+
+    padding:14px;
+
+    border:1px solid var(--border);
+
+    border-radius:10px;
+
+    font-size:15px;
+
+    outline:none;
+
+    transition:.3s;
+
+}
+
+.input-group input:focus,
+.input-group select:focus{
+
+    border-color:var(--secondary);
+
+    box-shadow:0 0 0 4px rgba(20,184,166,.15);
+
+}
+
+/* ================= ERRORS ================= */
+
+small{
+
+    color:var(--error);
+
+    font-size:13px;
+
+    display:block;
+
+    margin-top:5px;
+
+    min-height:18px;
+
+}
+
+/* ================= CHECKBOX ================= */
+
+.checkbox{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    margin:20px 0;
+
+}
+
+.checkbox input{
+
+    width:18px;
+
+    height:18px;
+
+}
+
+.checkbox label{
+
+    color:#555;
+
+}
+
+.checkbox a{
+
+    color:var(--primary);
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+}
+
+.checkbox a:hover{
+
+    text-decoration:underline;
+
+}
+
+/* ================= BUTTON ================= */
+
+button{
+
+    width:100%;
+
+    border:none;
+
+    padding:16px;
+
+    border-radius:10px;
+
+    background:var(--secondary);
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:var(--primary);
+
+    transform:translateY(-2px);
+
+}
+
+/* ================= LOGIN LINK ================= */
+
+.login-link{
+
+    margin-top:25px;
+
+    text-align:center;
+
+    color:#555;
+
+}
+
+.login-link a{
+
+    color:var(--primary);
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+}
+
+.login-link a:hover{
+
+    text-decoration:underline;
+
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+
+    background:var(--primary);
+
+    color:white;
+
+    text-align:center;
+
+    padding:22px;
+
+    margin-top:60px;
+
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:900px){
+
+.register{
+
+    grid-template-columns:1fr;
+
+}
+
+.left{
+
+    display:none;
+
+}
+
+.right{
+
+    padding:30px;
+
+}
+
+}
+
+@media(max-width:600px){
+
+nav{
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+.menu{
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    gap:15px;
+
+}
+
+.right h1{
+
+    font-size:28px;
+
+}
+
+button{
+
+    font-size:16px;
+
+}
+
+}
